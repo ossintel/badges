@@ -1,20 +1,20 @@
 {
   "github": "mayank1513",
-  "updatedAt": "2026-12-04T04:16:24.231Z",
+  "updatedAt": "2026-12-04T04:17:35.938Z",
   "identities": {
     "npm": {
       "handle": "mayank1513",
       "verified": true,
       "method": "npm-package-backlink",
       "proof": "pkg:@m2d/mdast -> https://github.com/md2docx/md2docx",
-      "verifiedAt": "2026-12-04T04:16:28.518Z"
+      "verifiedAt": "2026-12-04T04:17:38.931Z"
     },
     "stackoverflow": {
       "handle": "9640177",
       "verified": true,
       "method": "github-profile-link",
       "proof": "github.com/mayank1513 -> stackoverflow.com/users/9640177",
-      "verifiedAt": "2026-12-04T04:16:28.736Z"
+      "verifiedAt": "2026-12-04T04:17:39.122Z"
     }
   }
 }
