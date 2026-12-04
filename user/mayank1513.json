@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "label": "OSSIQ",
-  "message": "81/100",
-  "color": "green",
+  "message": "87/100",
+  "color": "brightgreen",
   "namedLogo": "github",
   "cacheSeconds": 3600
 }
